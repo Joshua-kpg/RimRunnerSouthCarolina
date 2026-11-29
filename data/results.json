@@ -2090,11 +2090,11 @@
   },
   "a883591a-1ff2-46c0-9b62-5f29db3595a1": {
    "awayMp": "7db3ce84-0175-403c-8ce0-6a3c9a0c4cd7",
-   "awayScore": 73,
+   "awayScore": 72,
    "date": "2026-11-28",
    "forfeit": false,
    "homeMp": "bceb4116-54b4-4720-b87b-9063cdef17a3",
-   "homeScore": 82,
+   "homeScore": 83,
    "neutral": null,
    "source": "scores-page",
    "state": "unlisted",
@@ -2705,6 +2705,21 @@
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
+   "winner": "away"
+  },
+  "df510565-632c-451c-a0a8-44ad0660cff3": {
+   "awayMp": "5b7919eb-6fe5-49aa-acaf-6c0d51d50f65",
+   "awayScore": 72,
+   "date": "2026-11-28",
+   "forfeit": false,
+   "gameId": "sc26-x049",
+   "gameType": "non-conference",
+   "homeMp": "05a05390-7171-412b-abac-6e4b7dc3de7e",
+   "homeScore": 53,
+   "neutral": true,
+   "source": "scores-page",
+   "state": "applied",
+   "verified": true,
    "winner": "away"
   },
   "e0aac58e-8fd5-4697-99fd-0a233fe5e8f4": {
