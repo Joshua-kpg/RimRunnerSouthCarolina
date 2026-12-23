@@ -6379,7 +6379,7 @@
   },
   "67bf236f-4e12-4d26-9f02-8b6074c056b5": {
    "awayMp": "85e935cb-0362-4db7-a764-424166491d51",
-   "awayScore": 48,
+   "awayScore": 49,
    "date": "2026-12-22",
    "forfeit": false,
    "homeMp": "dd533c0e-52d8-4fb5-b884-77f6fa73bd13",
@@ -8896,6 +8896,18 @@
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
+   "winner": "home"
+  },
+  "8c816e66-2f59-4063-925d-1b9b10275b4d": {
+   "awayMp": "d8656caa-2da6-46f3-8a42-e0be71215a10",
+   "awayScore": 63,
+   "date": "2026-12-23",
+   "forfeit": false,
+   "homeMp": "553c7833-72a8-40ed-a929-4f31b39c63a5",
+   "homeScore": 64,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
    "winner": "home"
   },
   "8cb4ee25-6d2a-4bce-b8d8-d563f037af9b": {
@@ -12240,7 +12252,7 @@
   },
   "c236564c-3bf0-4bd6-ab38-c9fe4433b441": {
    "awayMp": "fd9b9840-cd80-4cba-8bc8-3448083b5695",
-   "awayScore": 41,
+   "awayScore": 43,
    "date": "2026-12-22",
    "forfeit": false,
    "gameId": "sc26-0881",
@@ -12927,6 +12939,18 @@
    "state": "applied",
    "verified": true,
    "winner": "home"
+  },
+  "cdfaa3c3-67ea-4c4e-9ef3-58a0d1b920bf": {
+   "awayMp": "dce8b05e-a372-4896-b65e-0146e875a7b8",
+   "awayScore": 72,
+   "date": "2026-12-22",
+   "forfeit": false,
+   "homeMp": "9f1dee8a-9b5e-427e-9d87-392bfb054752",
+   "homeScore": 69,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
+   "winner": "away"
   },
   "ce329d51-a86d-4717-b173-d177131d6a7a": {
    "awayMp": "785cb1cb-6ee5-4a74-bf84-4c54e15a0988",
@@ -14044,6 +14068,18 @@
    "neutral": null,
    "source": "scores-page",
    "state": "applied",
+   "winner": "home"
+  },
+  "e0b64b7d-d5d1-4f70-a501-105e17850c99": {
+   "awayMp": "16a95e34-22ad-4e95-b3d7-295378b8c2df",
+   "awayScore": 53,
+   "date": "2026-12-21",
+   "forfeit": false,
+   "homeMp": "9f1dee8a-9b5e-427e-9d87-392bfb054752",
+   "homeScore": 57,
+   "neutral": null,
+   "source": "scores-page",
+   "state": "unlisted",
    "winner": "home"
   },
   "e0ec667b-71f2-4870-8e8f-adce78fd5c28": {
